@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="英文文法總覽：八十一個章節依文法主題分組，附講義、例句結構分析與練習。" />
+    <title>Grammar Atlas｜英文文法總覽</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./icon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script>
+      // 在畫面出現前套用深色設定，避免先閃一下淺色。鍵名與 src/App.tsx 的 THEME_KEY 相同
+      try {
+        if (localStorage.getItem('english-grammar-dag:theme:v1') === 'dark') document.documentElement.dataset.theme = 'dark';
+      } catch {
+        // 瀏覽器禁止儲存時使用淺色
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 字型樣式檔很大，以 media="print" 載入，不擋住畫面，載入後才套用 -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <script type="module" crossorigin src="./assets/index-D__KmGqo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-kMqbk8o9.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
